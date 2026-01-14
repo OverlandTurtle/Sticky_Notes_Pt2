@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Django generated files
+db.sqlite3
+
+# Virtual environments (just in case)
+venv/
+env/
+myenv/
+
+# macOS system files
+.DS_Store
+

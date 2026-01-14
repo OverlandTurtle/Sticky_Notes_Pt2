@@ -1,0 +1,23 @@
+<!-- notes/templates/notes/note_confirm_delete.html -->
+{% extends "base.html" %}
+
+{% block title %}
+  Delete Note
+{% endblock %}
+
+{% block content %}
+  <h2>Delete Note</h2>
+
+  <p>Are you sure you want to delete "<strong>{{ note.title }}</strong>"?</p>
+
+  <form method="post">
+    {% csrf_token %}
+    <button type="submit">
+        Yes, delete!
+    </button>
+  </form>
+
+  <p>
+    <a href="{% url 'note_detail' note.pk %}">No, go back.</a>
+  </p>
+{% endblock %}
